@@ -30,18 +30,11 @@ function scc_register_admin_menus()
 add_action('admin_enqueue_scripts', 'scc_enqueue_admin_assets');
 function scc_enqueue_admin_assets($hook)
 {
-    $scc_pages = [
-        'toplevel_page_scc-customers-club',
-        'باشگاه-مشتریان_page_scc-score-setting',
-        'باشگاه-مشتریان_page_scc-set-score',
-        'باشگاه-مشتریان_page_scc-score-requests',
-        'باشگاه-مشتریان_page_scc-benefit-requests',
-    ];
-
-    if (!in_array($hook, $scc_pages) && strpos($hook, 'scc-') === false && strpos($hook, 'saadat') === false) {
-        // Still try to enqueue on any CC page
-        if (!str_contains($hook, 'customers-club') && !str_contains($hook, 'scc')) return;
+    if (
+        $hook === 'toplevel_page_scc-customers-club' ||
+        strpos($hook, 'scc-') !== false
+    ) {
+        wp_enqueue_style('scc-admin', SCC_PLUGIN_URL . 'assets/css/admin.css', [], SCC_VERSION);
+        wp_enqueue_script('scc-admin-js', SCC_PLUGIN_URL . 'assets/js/admin.js', ['jquery'], SCC_VERSION, true);
     }
-
-    wp_enqueue_style('scc-admin', SCC_PLUGIN_URL . 'assets/css/admin.css', [], SCC_VERSION);
 }

@@ -4,7 +4,7 @@
  * Plugin URI:  https://saadatholding.com
  * Description: پلاگین باشگاه مشتریان سعادت هلدینگ
  * Version:     1.0.0
- * Author:      Saadat Holding
+ * Author:      Mehdi Rahimi
  * Text Domain: scc
  */
 

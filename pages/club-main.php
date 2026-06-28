@@ -2,7 +2,7 @@
 if (!defined('ABSPATH')) exit;
 
 get_header();
-checkUserLogin();
+scc_check_user_login();
 
 $user          = wp_get_current_user();
 $stagnantScore = floatval(get_user_meta($user->ID, 'stagnantScore', true));

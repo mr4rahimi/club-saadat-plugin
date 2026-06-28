@@ -2,7 +2,7 @@
 if (!defined('ABSPATH')) exit;
 
 get_header();
-checkUserLogin();
+scc_check_user_login();
 
 $user          = wp_get_current_user();
 $stagnantScore = floatval(get_user_meta($user->ID, 'stagnantScore', true));
@@ -111,7 +111,7 @@ function scc_render_gift_item($score, $type, $customerNumber, $nowDate, $user)
             <?php if (!empty($parts[1])) : ?>
             <div class="col-span-1 pb-6 max-md:pb-4 flex items-start justify-between border-b border-[#E4E3E1]">
                 <span class="text-base max-md:text-sm text-secondary-400 font-medium">تاریخ:</span>
-                <span class="text-base max-md:text-sm text-gray-700 font-bold"><?php echo esc_html(parsidate('Y M d', $parts[1], 'per')) ?></span>
+                <span class="text-base max-md:text-sm text-gray-700 font-bold"><?php echo esc_html(scc_parsidate('Y M d', $parts[1], 'per')) ?></span>
             </div>
             <?php endif; ?>
             <div class="col-span-1 pb-6 max-md:pb-4 flex items-start justify-between border-b border-[#E4E3E1]">
