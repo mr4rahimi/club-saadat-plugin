@@ -3,14 +3,14 @@
  * Plugin Name: Saadat Customers Club
  * Plugin URI:  https://saadatholding.com
  * Description: پلاگین باشگاه مشتریان سعادت هلدینگ
- * Version:     1.0.0
+ * Version:     1.2.0
  * Author:      Mehdi Rahimi
  * Text Domain: scc
  */
 
 if (!defined('ABSPATH')) exit;
 
-define('SCC_VERSION', '1.0.0');
+define('SCC_VERSION', '1.2.0');
 define('SCC_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SCC_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('SCC_PLUGIN_SLUG', 'saadat-customers-club');
